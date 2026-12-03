@@ -132,7 +132,7 @@ function runOxlint(
   configPath?: string,
   extraArgs: string[] = []
 ): RunResult {
-  const args: string[] = ["--format", "json"];
+  const args: string[] = ["--format", "json", "--threads", "1"];
 
   if (configPath) {
     args.push("--config", configPath);
